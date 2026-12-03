@@ -22,6 +22,7 @@ List of open-source [TypingMind extensions](https://docs.typingmind.com/typing-m
 ## Tools & Utilities
 
 - [ChatGPT2TypingMind](https://github.com/K2daOz/chatgpt2typingmind) - by workbench digital. Migrate all ChatGPT chats, projects & images to TypingMind with a Windows GUI app. Auto-detects projects & Custom GPTs, creates nested folder hierarchies, and hosts images via Cloudflare R2 (free). Supports incremental delta-sync.
+- [PostOnce MCP](https://postonce.to/integrations/mcp) - by PostOnce. Crosspost and autopost from chat: one request publishes native posts to Instagram, TikTok, YouTube, LinkedIn, X, Facebook, Threads, Bluesky and Pinterest (plus Farcaster, Nostr and Telegram), and autopost workflows repost every new video from one account to the others. Add `https://postonce.to/mcp` as a remote MCP server (OAuth, or `Authorization: Bearer <key>`), or run `npx -y @postonce/mcp` with `POSTONCE_API_KEY`.
 
 ## Plugins
 
