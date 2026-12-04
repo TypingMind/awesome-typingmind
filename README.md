@@ -59,6 +59,7 @@ List of cool [TypingMind plugins](https://docs.typingmind.com/plugins).
   - [Excalidraw Diagram](https://cloud.typingmind.com/plugins/p-01JKR38SJK3JH8MPTJYJSMDXJS) - by Ben Tran
   - [Feynman Diagram](https://github.com/benhaotang/typingmind-feynmf) - by Benhao Tang, let LLM use feynman.js to help you understand quantum field theory
   - [FLUX 1 [Schnell]](https://github.com/Btran1291/TMPlugin-FluxSchnell) - by Ben Tran
+  - [GenMagic Image Generation](https://github.com/founden-bot/plugin-genmagic) - by GenMagic (60+ AI image models on one pay-as-you-go API key)
   - [Get Weather](https://github.com/Btran1291/TMPlugin-GetWeather) - by Ben Tran
   - [Grok Image Generation](https://cloud.typingmind.com/plugins/p-01JD02YSJ4RMYSMY2X2JRC21TN) - by mcarcaso
   - [Grounding with google](https://github.com/Btran1291/TMPlugin-GroundingWithGoogle) - by Ben Tran
