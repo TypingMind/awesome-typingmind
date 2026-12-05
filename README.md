@@ -22,6 +22,7 @@ List of open-source [TypingMind extensions](https://docs.typingmind.com/typing-m
 ## Tools & Utilities
 
 - [ChatGPT2TypingMind](https://github.com/K2daOz/chatgpt2typingmind) - by workbench digital. Migrate all ChatGPT chats, projects & images to TypingMind with a Windows GUI app. Auto-detects projects & Custom GPTs, creates nested folder hierarchies, and hosts images via Cloudflare R2 (free). Supports incremental delta-sync.
+- [SproutsData](https://dashboard.sproutsdata.ai/docs/mcp) - by SproutsData. Hosted MCP server that powers agentic queries across thousands of unique datasets. Add `https://mcp.sproutsdata.ai` as a custom connector and sign in with OAuth, or add your API key in the `X-API-Key` header, then search companies and people in plain English, find look-alike companies and look up full records. Start free, no card.
 
 ## Plugins
 
