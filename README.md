@@ -22,6 +22,7 @@ List of open-source [TypingMind extensions](https://docs.typingmind.com/typing-m
 ## Tools & Utilities
 
 - [ChatGPT2TypingMind](https://github.com/K2daOz/chatgpt2typingmind) - by workbench digital. Migrate all ChatGPT chats, projects & images to TypingMind with a Windows GUI app. Auto-detects projects & Custom GPTs, creates nested folder hierarchies, and hosts images via Cloudflare R2 (free). Supports incremental delta-sync.
+- [SortViral](https://sortviral.com/ai/?utm_source=github&utm_campaign=awesome-typingmind) - by PostOnce. TikTok, Instagram and YouTube MCP: sort any creator's posts by views and find the viral outliers. Requires the free SortViral Chrome extension (sortviral.com). Runs in your own Chrome, signed in as you. Read-only. Add `npx -y sortviral-mcp` as a local MCP server; no API key. Source: [postoncehq/sortviral-skills](https://github.com/postoncehq/sortviral-skills).
 
 ## Plugins
 
