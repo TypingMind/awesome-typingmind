@@ -52,6 +52,7 @@ List of cool [TypingMind plugins](https://docs.typingmind.com/plugins).
 - [Perplexity search with OpenRouter API](https://github.com/serajoddin-aliabadi/plugin-perplexity-search-openrouter) - This plugin allows the AI assistant to search for information from the internet using Perplexity with OpenRouter API.
 
 - User-Contributed Plugins (Free)
+  - [Giky API Saved Catalog Review](https://github.com/shisan12323/giky-api-typingmind-catalog-review) - Compare one model's recorded rates and input-image fees across two selected catalog JSON snapshots. The plugin runs without networking or an API key.
   - [Book Search](https://github.com/Btran1291/TMPlugin-BookSearch) - by Ben Tran
   - [Critique Search](https://cloud.typingmind.com/plugins/p-01JKR3K0FM6RV47ETRZH335G9W) - by Ben Tran
   - [Enhanced Image Search](https://cloud.typingmind.com/plugins/p-01JKR2NS3AT0M3733GDDZTAMH9) - by Ben Tran
