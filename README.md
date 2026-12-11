@@ -22,6 +22,7 @@ List of open-source [TypingMind extensions](https://docs.typingmind.com/typing-m
 ## Tools & Utilities
 
 - [ChatGPT2TypingMind](https://github.com/K2daOz/chatgpt2typingmind) - by workbench digital. Migrate all ChatGPT chats, projects & images to TypingMind with a Windows GUI app. Auto-detects projects & Custom GPTs, creates nested folder hierarchies, and hosts images via Cloudflare R2 (free). Supports incremental delta-sync.
+- [Lead Scorer MCP](https://lead-scorer.com/mcp-server) - by NYMPHAR.AI. Review posts and comments from LinkedIn, X, and Reddit, draft replies, schedule approved LinkedIn posts, and track sales opportunities. Connect the remote server at `https://mcp.lead-scorer.com/mcp` with OAuth.
 
 ## Plugins
 
