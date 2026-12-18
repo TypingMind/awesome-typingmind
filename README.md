@@ -23,6 +23,7 @@ List of open-source [TypingMind extensions](https://docs.typingmind.com/typing-m
 
 - [ChatGPT2TypingMind](https://github.com/K2daOz/chatgpt2typingmind) - by workbench digital. Migrate all ChatGPT chats, projects & images to TypingMind with a Windows GUI app. Auto-detects projects & Custom GPTs, creates nested folder hierarchies, and hosts images via Cloudflare R2 (free). Supports incremental delta-sync.
 
+- [DocStar](https://docstar.io) - by Walkover. DocStar turns your product's API into published docs that your users' AI assistants can read and call. Connect the remote server at `https://mcp.docstar.io/mcp` with OAuth.
 ## Plugins
 
 List of cool [TypingMind plugins](https://docs.typingmind.com/plugins).
