@@ -24,7 +24,6 @@ List of open-source [TypingMind extensions](https://docs.typingmind.com/typing-m
 - [ChatGPT2TypingMind](https://github.com/K2daOz/chatgpt2typingmind) - by workbench digital. Migrate all ChatGPT chats, projects & images to TypingMind with a Windows GUI app. Auto-detects projects & Custom GPTs, creates nested folder hierarchies, and hosts images via Cloudflare R2 (free). Supports incremental delta-sync.
 - [ViaSocket](https://viasocket.com/) - by Walkover. Infrastructure for building apps and AI agents, with integrations, automation and AI capabilities. Connect the remote server at `https://connect.viasocket.com/mcp` with OAuth.
 
-
 ## Plugins
 
 List of cool [TypingMind plugins](https://docs.typingmind.com/plugins).
